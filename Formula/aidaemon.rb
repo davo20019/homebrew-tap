@@ -2,25 +2,25 @@ class Aidaemon < Formula
   desc "Personal AI agent daemon with tool use, MCP integration, and persistent memory"
   homepage "https://aidaemon.ai/"
   license "MIT"
-  version "0.27.1"
+  version "0.27.2"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/davo20019/aidaemon/releases/download/v0.27.1/aidaemon-macos-aarch64.tar.gz"
-      sha256 "d0625b7c9306e5edac92d7f187a44c74a296735ef97e5e07a7d1d712859d25e3"
+      url "https://github.com/davo20019/aidaemon/releases/download/v0.27.2/aidaemon-macos-aarch64.tar.gz"
+      sha256 "bb713beb762862994ba656d1e4d122fcf8f77675fb54ca65feccd38c0514ea17"
     else
-      url "https://github.com/davo20019/aidaemon/releases/download/v0.27.1/aidaemon-macos-x86_64.tar.gz"
-      sha256 "a3d0b8538c21d6e85243b75d8beace97eb6f52503ad5db5da3157d8206c8f116"
+      url "https://github.com/davo20019/aidaemon/releases/download/v0.27.2/aidaemon-macos-x86_64.tar.gz"
+      sha256 "238ccd7aea26fc41167185407c42521c20a92adb133bcc4bd72316e4bf75016e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/davo20019/aidaemon/releases/download/v0.27.1/aidaemon-linux-aarch64.tar.gz"
-      sha256 "8989acb2bcb7814ff36dd7f0c136b31ad9f3f4ca6bdc2b0ceb4ed4c16315c454"
+      url "https://github.com/davo20019/aidaemon/releases/download/v0.27.2/aidaemon-linux-aarch64.tar.gz"
+      sha256 "9a1164d0f07a1a938affd711643a754bb70d286c89727edf3b06ad156876dfa4"
     else
-      url "https://github.com/davo20019/aidaemon/releases/download/v0.27.1/aidaemon-linux-x86_64.tar.gz"
-      sha256 "cec0aa971b27ae57c043513fa6efaee8be8ac69e796900f94d604614bc1a5091"
+      url "https://github.com/davo20019/aidaemon/releases/download/v0.27.2/aidaemon-linux-x86_64.tar.gz"
+      sha256 "fc7c96c592503a610beb27a4f1a792585cbe9a2916d21b1ac63330610010f861"
     end
   end
 
